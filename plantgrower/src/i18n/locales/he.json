@@ -1,0 +1,151 @@
+{
+  "onboarding": {
+    "welcome": "ברוכים הבאים ל-PlantGrower",
+    "tagline": "מזהים צמחים, מאבחנים בעיות ושומרים על כולם בחיים.",
+    "getStarted": "בואו נתחיל"
+  },
+  "auth": {
+    "signIn": "התחברות",
+    "signUp": "יצירת חשבון",
+    "email": "אימייל",
+    "password": "סיסמה",
+    "noAccount": "אין לך חשבון? הרשמה",
+    "haveAccount": "כבר יש לך חשבון? התחברות",
+    "signUpSuccess": "בדקו את תיבת הדואר לאישור האימייל, ואז התחברו."
+  },
+  "tabs": {
+    "myPlants": "הצמחים שלי",
+    "identify": "זיהוי",
+    "diagnose": "אבחון",
+    "settings": "הגדרות"
+  },
+  "health": {
+    "thriving": "פורח",
+    "needs_care": "דורש טיפול",
+    "dying": "גוסס"
+  },
+  "myPlants": {
+    "title": "הצמחים שלי",
+    "empty": "אין עדיין צמחים. זהו את הצמח הראשון שלכם כדי להתחיל.",
+    "emptyCta": "זיהוי צמח",
+    "waterDue": "זמן השקיה",
+    "waterOverdue": "ההשקיה באיחור"
+  },
+  "identify": {
+    "title": "זיהוי צמח",
+    "intro": "צלמו או בחרו תמונה של צמח והבינה המלאכותית תזהה את המין.",
+    "takePhoto": "צילום תמונה",
+    "choosePhoto": "בחירה מהספרייה",
+    "identifying": "מזהה…",
+    "notAPlant": "לא הצלחנו למצוא צמח בתמונה. נסו צילום ברור יותר של העלים או של הצמח כולו.",
+    "confidence": "רמת ביטחון",
+    "alternatives": "אפשרויות נוספות",
+    "addToMyPlants": "הוספה לצמחים שלי",
+    "added": "נוסף לצמחים שלי",
+    "tryAgain": "ניסיון עם תמונה אחרת",
+    "aiDisclosure": "הזיהוי נוצר על ידי בינה מלאכותית ועלול להיות שגוי."
+  },
+  "diagnose": {
+    "title": "אבחון צמח",
+    "intro": "צלמו צמח שמתקשה והבינה המלאכותית תעריך את מצבו.",
+    "selectPlant": "קישור לאחד מהצמחים שלי (אופציונלי)",
+    "noLinkedPlant": "ללא קישור לצמח",
+    "diagnosing": "מאבחן…",
+    "summary": "סיכום",
+    "issues": "בעיות שנמצאו",
+    "noIssues": "לא נמצאו בעיות",
+    "recommendedActions": "מה לעשות",
+    "severity": {
+      "low": "נמוכה",
+      "medium": "בינונית",
+      "high": "גבוהה"
+    },
+    "issueType": {
+      "underwatering": "חוסר השקיה",
+      "overwatering": "השקיית יתר",
+      "pest": "מזיקים",
+      "disease": "מחלה",
+      "light": "בעיית תאורה",
+      "nutrient": "חוסר בחומרי הזנה",
+      "other": "אחר"
+    },
+    "aiDisclosure": "האבחון נוצר על ידי בינה מלאכותית ועלול להיות שגוי."
+  },
+  "plantDetail": {
+    "careGuide": "מדריך טיפול",
+    "loadingGuide": "מכינים את מדריך הטיפול…",
+    "watering": "השקיה",
+    "wateringEvery": "כל {{count}} ימים",
+    "light": "תאורה",
+    "soil": "אדמה",
+    "humidity": "לחות",
+    "temperature": "טמפרטורה",
+    "fertilizing": "דישון",
+    "commonIssues": "בעיות נפוצות",
+    "petToxicity": "בטיחות לחיות מחמד",
+    "difficulty": "רמת קושי",
+    "difficultyLevel": {
+      "easy": "קל",
+      "moderate": "בינוני",
+      "hard": "קשה"
+    },
+    "markWatered": "סימון כהושקה",
+    "lastWatered": "הושקה לאחרונה",
+    "journal": "יומן",
+    "journalEmpty": "אין עדיין רשומות ביומן.",
+    "journalType": {
+      "note": "הערה",
+      "photo": "תמונה",
+      "watered": "הושקה",
+      "fertilized": "דושן",
+      "diagnosis": "אבחון"
+    },
+    "deletePlant": "הסרת הצמח",
+    "deletePlantConfirm": "להסיר את הצמח ואת היומן שלו? לא ניתן לבטל פעולה זו."
+  },
+  "paywall": {
+    "title": "התחילו 3 ימי ניסיון בחינם",
+    "subtitle": "לאחר מכן, המשיכו במחיר של כוס קפה בחודש.",
+    "featureIdentify": "זיהוי צמחים ללא הגבלה עם בינה מלאכותית",
+    "featureDiagnose": "אבחון בריאות עם צעדי טיפול",
+    "featureCare": "מדריכי טיפול מותאמים ותזכורות",
+    "cta": "התחל ניסיון בחינם",
+    "restore": "שחזור רכישות",
+    "aiDisclosure": "זיהוי הצמח ואבחון הבריאות נוצרים על ידי בינה מלאכותית ועלולים להיות שגויים. יש לוודא את המידע לפני אכילה על ידי חיות מחמד או בני אדם, או כאשר בריאות הצמח נוגעת לבטיחות.",
+    "unavailable": "רכישות אינן זמינות בגרסה זו."
+  },
+  "settings": {
+    "title": "הגדרות",
+    "language": "שפה",
+    "english": "English",
+    "hebrew": "עברית",
+    "languageReloadNote": "החלפת שפה מפעילה מחדש את האפליקציה כדי להחיל את כיוון הפריסה.",
+    "account": "חשבון",
+    "subscription": "מנוי",
+    "subscriptionActive": "פעיל",
+    "subscriptionInactive": "ללא מנוי",
+    "manageSubscription": "ניהול המנוי",
+    "signOut": "התנתקות",
+    "deleteAccount": "מחיקת חשבון",
+    "deleteAccountConfirm": "פעולה זו מוחקת לצמיתות את החשבון, הצמחים והתמונות שלך. לא ניתן לבטל פעולה זו.",
+    "legal": "מידע משפטי",
+    "privacyPolicy": "מדיניות פרטיות",
+    "termsOfService": "תנאי שימוש"
+  },
+  "common": {
+    "cancel": "ביטול",
+    "delete": "מחיקה",
+    "save": "שמירה",
+    "ok": "אישור",
+    "retry": "ניסיון חוזר",
+    "loading": "טוען…"
+  },
+  "errors": {
+    "rateLimited": "ביצעת יותר מדי בקשות — אנא המתן דקה ונסה שוב.",
+    "dailyLimitReached": "הגעת למגבלה היומית. אנא נסה שוב מחר.",
+    "subscriptionRequired": "נדרש מנוי פעיל עבור תכונה זו.",
+    "generic": "משהו השתבש. אנא נסה שוב.",
+    "offline": "אתה במצב לא מקוון. הפעולה תסתנכרן כשתחזור להיות מקוון.",
+    "photoPermission": "PlantGrower זקוקה לגישה למצלמה או לתמונות כדי להמשיך."
+  }
+}
