@@ -1,0 +1,11 @@
+{
+  "appId": "com.itaitoker.roofgarden",
+  "appName": "Roof Garden",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#E7EADF"
+  }
+}
